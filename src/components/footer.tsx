@@ -98,7 +98,7 @@ export function Footer() {
         </div>
 
         <div className="border-t mt-8 pt-8 text-center text-sm text-muted-foreground">
-          <p>&copy; {currentYear} LuxeStore. All rights reserved.</p>
+          <p>&copy; {currentYear} LuxeStore. Developed by Artl Studio, LLC.</p>
         </div>
       </div>
     </footer>
