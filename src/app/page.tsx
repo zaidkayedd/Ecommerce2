@@ -11,65 +11,73 @@ const defaultFeaturedProducts = [
     id: '1',
     name: 'Luxury Leather Handbag',
     price: 299.99,
-    image: 'https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=500&h=500&fit=crop',
+    image: 'https://img.freepik.com/free-photo/antique-hand-bag-layout-with-place-text-jewellery-background-mockup-banner-fashion-accessories_460848-12976.jpg?semt=ais_hybrid&w=740&q=80',
     category: 'Accessories',
-    rating: 4.8
+    rating: 4.8,
+   
   },
   {
     id: '2',
     name: 'Premium Silk Scarf',
     price: 89.99,
-    image: 'https://images.unsplash.com/photo-1601924994987-69e26d50dc26?w=500&h=500&fit=crop',
+    image: 'https://m.media-amazon.com/images/I/81uhlf-AWkL._AC_SL1500_.jpg',
     category: 'Accessories',
-    rating: 4.6
+    rating: 4.6,
+ 
   },
   {
     id: '3',
     name: 'Designer Sunglasses',
     price: 159.99,
-    image: 'https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=500&h=500&fit=crop',
+    image: 'https://media.istockphoto.com/id/897713356/photo/shades.jpg?s=612x612&w=0&k=20&c=n10yb1l7JGs5k5KTmyKEvnmrQ9TiuQxFiIRM2yul0Gw=',
     category: 'Eyewear',
-    rating: 4.7
+    rating: 4.7,
+ 
   },
   {
     id: '4',
     name: 'Gold Plated Watch',
     price: 449.99,
-    image: 'https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=500&h=500&fit=crop',
+    image: 'https://cdn.shopify.com/s/files/1/1429/8644/files/amorous_casablanca_gold_bracelet.png?v=1767096158',
     category: 'Watches',
-    rating: 4.9
+    rating: 4.9,
+ 
   },
   {
     id: '5',
     name: 'Cashmere Sweater',
     price: 179.99,
-    image: 'https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=500&h=500&fit=crop',
+    image: 'https://turnbullandasser.co.uk/cdn/shop/files/ZZKC4250_205000_2050_F_1000x.jpg?v=1697829346',
     category: 'Clothing',
-    rating: 4.5
+    rating: 4.5,
+
   },
   {
     id: '6',
     name: 'Leather Belt',
     price: 79.99,
-    image: 'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500&h=500&fit=crop',
+    image: 'https://img.freepik.com/premium-photo/leather-belt-isolated-white-background_29402-1021.jpg',
     category: 'Accessories',
-    rating: 4.4
+    rating: 4.4,
+ 
   },
   {
     id: '7',
     name: 'Designer Wallet',
     price: 129.99,
-    image: 'https://images.unsplash.com/photo-1627123424574-724758594e93?w=500&h=500&fit=crop',
+    image: 'https://img.freepik.com/free-photo/accessory-fashion-shopping-woman-purse_1203-6480.jpg?semt=ais_hybrid&w=740&q=80',
     category: 'Accessories',
-    rating: 4.6
+    rating: 4.6,
+
   },
   {
     id: '8',
     name: 'Silk Tie Collection',
     price: 59.99,
-    image: 'https://images.unsplash.com/photo-1589756823695-278bc923f962?w=500&h=500&fit=crop',
+    image: 'https://brucefield.com/img/p/5/2/0/3/0/52030.jpg',
     category: 'Clothing',
-    rating: 4.3
+    rating: 4.3,
+
   }
 ]
 
